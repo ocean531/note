@@ -17,3 +17,4 @@ ssh-keygen -t rsa -b 4096 -C "你的邮箱" //生成ssh密钥
 git remote set-url origin git@github.com:你的用户名/你的仓库名.git //连接远程仓库
 git push //上传代码
 ```
+
